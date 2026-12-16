@@ -44,6 +44,7 @@ export interface PriceEntry {
   rarity?: Rarity;
   subType: SubType;
   marketPrice: number;
+  lowPrice: number;   // lowest current listing — fallback when marketPrice is $0
   midPrice: number;
   image?: string;
 }

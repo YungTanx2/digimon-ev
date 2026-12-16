@@ -65,7 +65,7 @@ const NON_BOOSTER_RE = new RegExp([
     '|Championship[^)]*Tamers Pack[^)]*',
     '|Ultimate Cup[^)]*',
     '|Regulation Battle[^)]*',
-    '|Cyber Eden Release Event[^)]*',
+    '|[^)]*Release Event[^)]*',  // any set's release-event promo, e.g. "(Ignition of X Release Event Winner)"
     '|World Championship[^)]*',
     '|Premium Heroines Set',
     '|Digimon Animation Series[^)]*',
@@ -208,17 +208,19 @@ export function matchPrices(products: TCGProduct[], prices: TCGPrice[]): PriceEn
 
     if (foilPrice) {
       const marketPrice = foilPrice.marketPrice ?? 0;
+      const lowPrice    = foilPrice.lowPrice    ?? 0;
       const midPrice    = foilPrice.midPrice    ?? 0;
-      if (marketPrice > 0 || midPrice > 0) {
-        entries.push({ productId: product.productId, name: product.name, rarity, subType: 'Foil', marketPrice, midPrice, image });
+      if (marketPrice > 0 || lowPrice > 0 || midPrice > 0) {
+        entries.push({ productId: product.productId, name: product.name, rarity, subType: 'Foil', marketPrice, lowPrice, midPrice, image });
       }
     }
 
     if (normalPrice) {
       const marketPrice = normalPrice.marketPrice ?? 0;
+      const lowPrice    = normalPrice.lowPrice    ?? 0;
       const midPrice    = normalPrice.midPrice    ?? 0;
-      if (marketPrice > 0 || midPrice > 0) {
-        entries.push({ productId: product.productId, name: product.name, rarity, subType: 'Normal', marketPrice, midPrice, image });
+      if (marketPrice > 0 || lowPrice > 0 || midPrice > 0) {
+        entries.push({ productId: product.productId, name: product.name, rarity, subType: 'Normal', marketPrice, lowPrice, midPrice, image });
       }
     }
   }

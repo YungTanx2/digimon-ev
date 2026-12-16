@@ -1,0 +1,8 @@
+{
+  "_comment": "BT-27 Ignition of X — Standard 24×12 mainline BT box (groupId 24865, released 2026-12-11). Official breakdown: C40/U26/R21/SR12/UltimateRare3/SEC2/SP4 = 108 types. Inherits Standard SR/SEC/Alt Art from defaults. User-confirmed 2026-12-15: Ultimate Rare rate same as BT-26 (~1/box), and Rare Pull shares SP's case-hit slot.",
+  "hitDistribution": {
+    "Ultimate Rare": { "oneInXPacks": 24,  "_comment": "~1 per box — user-confirmed same as BT-26" },
+    "SP":            { "oneInXPacks": 720, "_comment": "Half of the shared SP/Rare Pull pool. Pool = Standard SP rate 1/360 packs (4 per 5 cases), split 1:1 like the EX-09–12 precedent" },
+    "Rare Pull":     { "oneInXPacks": 720, "_comment": "Other half of the shared SP/Rare Pull pool — never both in one case" }
+  }
+}
