@@ -1,0 +1,7 @@
+{
+  "_comment": "BT-27 Ignition of X — Standard 24×12 mainline BT box (groupId 24865, released 2026-12-11). Official breakdown: C40/U26/R21/SR12/UltimateRare3/SEC2/SP4 = 108 types. Same rarity layout as BT-26, so Ultimate Rare mirrors BT-26's still-unconfirmed estimate. Rare Pull (2 cards) has no rate, same as BT-26 — shows as a greyed $0 row.",
+  "_placeholder": true,
+  "hitDistribution": {
+    "Ultimate Rare": { "oneInXPacks": 24, "_comment": "ESTIMATE — ~1 per box, copied from BT-26 (itself a guess; EX-13 confirmed 2/box). Replace with real BT-27 rate." }
+  }
+}

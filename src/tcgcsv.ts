@@ -65,7 +65,7 @@ const NON_BOOSTER_RE = new RegExp([
     '|Championship[^)]*Tamers Pack[^)]*',
     '|Ultimate Cup[^)]*',
     '|Regulation Battle[^)]*',
-    '|Cyber Eden Release Event[^)]*',
+    '|[^)]*Release Event[^)]*',  // any set's release-event promo, e.g. "(Ignition of X Release Event Winner)"
     '|World Championship[^)]*',
     '|Premium Heroines Set',
     '|Digimon Animation Series[^)]*',
