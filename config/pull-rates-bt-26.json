@@ -1,7 +1,8 @@
 {
-  "_comment": "BT-26 Timeless Bonds — inherits Standard 24×12 defaults (SR/SEC/Alt Art/SP). First mainline BT set to include Ultimate Rare (previously BT-25 premium only) — 3 unique Ultimate Rare cards per official product config. No community pull-rate data yet (set released 2026-09-04); estimate below mirrors BT-25's ~1/box Ultimate Rare rate. Update when real data emerges.",
-  "_placeholder": true,
+  "_comment": "BT-26 Timeless Bonds — inherits Standard 24×12 defaults (SR/SEC/Alt Art). First mainline BT set to include Ultimate Rare (previously BT-25 premium only) — 3 unique Ultimate Rare cards per official product config. User-confirmed 2026-12-15: Ultimate Rare ~1/box, and Rare Pull shares SP's case-hit slot.",
   "hitDistribution": {
-    "Ultimate Rare": { "oneInXPacks": 24, "_comment": "ESTIMATE — ~1 per box, borrowed from BT-25 precedent. Not yet confirmed for BT-26." }
+    "Ultimate Rare": { "oneInXPacks": 24,  "_comment": "~1 per box — user-confirmed 2026-12-15 (same rate carried into BT-27)" },
+    "SP":            { "oneInXPacks": 720, "_comment": "Half of the shared SP/Rare Pull pool. Pool = Standard SP rate 1/360 packs (4 per 5 cases), split 1:1" },
+    "Rare Pull":     { "oneInXPacks": 720, "_comment": "Other half of the shared SP/Rare Pull pool — never both in one case" }
   }
 }
